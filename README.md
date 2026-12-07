@@ -127,3 +127,8 @@ Licensed under the [MIT License](LICENSE). See [TERMS.md](TERMS.md) (acceptable 
 
 [Mangesh Bhattacharya](https://github.com/Mangesh-Bhattacharya): cybersecurity practitioner and MITS-AI
 graduate (Ontario Tech University).
+##
+Majak Aguer
+student id 10109090
+Program MITS
+Email. Majakmayolyuot.aguer@ontariotechu.net
